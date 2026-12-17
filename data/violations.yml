@@ -1,6 +1,14 @@
 # PLEASE SORT THE ENTRIES by (inverse) date
 
 - title: Privacy violation
+  from: United States 🇺🇸
+  year: 2026
+  month: "December"
+  source: "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
+  reason: "For not letting parents and schools use its online search engine without AI mode."
+  settlement: "$1B"
+
+- title: Privacy violation
   from: Ireland 🇮🇪
   year: 2026
   month: "September"
