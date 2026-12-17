@@ -1,11 +1,16 @@
 # Site settings
 baseurl = "https://www.violatedbygoogle.com"
-languageCode = "en-us"
 title = "Violated by Google"
 theme = "spectre-pixel-custom"
 
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "RSS"]
+
+[languages]
+  [languages.en]
+    direction = 'ltr'
+    label = 'English'
+    locale = 'en-US'
 
 [minify]
   disableXML = true

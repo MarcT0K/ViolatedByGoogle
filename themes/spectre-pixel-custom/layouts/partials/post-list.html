@@ -1,7 +1,7 @@
 <div class="timeline">
   {{ $curYear := 1900 }}
   {{ $curMonth := "null" }}
-  {{ range .Site.Data.violations }}
+  {{ range hugo.Data.violations }}
   {{ if ne $curYear .year}}
   {{ $curYear = .year}}
   {{ $curMonth = "null" }}
